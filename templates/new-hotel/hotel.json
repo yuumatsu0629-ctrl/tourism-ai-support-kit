@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "hotel_id": "new-hotel",
+  "demo_only": true,
+  "name": {
+    "ja": "（ここにホテル名）",
+    "ko": "(숙소 이름을 입력)",
+    "pt-BR": "(Nome da hospedagem)"
+  },
+  "address": {
+    "ja": "京都府京都市中央区桜町1-2-3（架空住所）",
+    "ko": "일본 교토부 교토시 주오구 사쿠라마치 1-2-3 (가상 주소)",
+    "pt-BR": "1-2-3 Sakuramachi, Chuo-ku, Kyoto, Japão (endereço fictício)"
+  },
+  "country": "Japan",
+  "city": "Kyoto",
+  "contact": {
+    "phone": "+81-75-000-0000（架空番号）",
+    "whatsapp": "81750000000",
+    "email": "staff@demo-hotel.example",
+    "front_desk_hours": "24時間"
+  },
+  "check_in": "15:00",
+  "check_out": "11:00",
+  "rooms": {
+    "count": 30,
+    "types": [
+      "single",
+      "double",
+      "twin",
+      "family"
+    ],
+    "facilities": [
+      "air_conditioning",
+      "television",
+      "refrigerator",
+      "electric_kettle",
+      "hair_dryer",
+      "private_bathroom"
+    ]
+  },
+  "wifi": {
+    "available": true,
+    "ssid": "AO-Demo-Guest",
+    "password_public": false,
+    "access_method": "front_desk"
+  },
+  "breakfast": {
+    "available": true,
+    "start": "07:00",
+    "end": "10:00",
+    "adult_price": 1500,
+    "currency": "JPY",
+    "style": "buffet",
+    "location": "1階レストラン"
+  },
+  "parking": {
+    "available": true,
+    "spaces": 10,
+    "price": 0,
+    "currency": "JPY",
+    "reservation_required": false,
+    "allocation": "first_come"
+  },
+  "transport": {
+    "origin": "京都駅",
+    "origin_to_hotel": "タクシー約15分",
+    "bus_stop": "桜町停留所",
+    "bus_walk_minutes": 3,
+    "rail_station": "中央駅",
+    "rail_walk_minutes": 8
+  },
+  "cancellation": {
+    "policy": "standard_demo",
+    "free_until_days_before": 7,
+    "days_6_to_3_percent": 30,
+    "days_2_to_1_percent": 50,
+    "same_day_percent": 80,
+    "no_show_percent": 100,
+    "booking_platform_terms_override": true
+  },
+  "emergency": {
+    "front_desk_contact": true,
+    "local_emergency_numbers_are_location_specific": true,
+    "numbers": {
+      "medical": "119",
+      "fire": "119",
+      "police": "110",
+      "country": "Japan"
+    }
+  },
+  "last_updated": "2026-12-19"
+}

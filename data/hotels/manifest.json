@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "default_hotel_id": "demo-hotel",
+  "hotels": [
+    "demo-hotel",
+    "haneul-guesthouse",
+    "pousada-sol-bonito"
+  ]
+}
